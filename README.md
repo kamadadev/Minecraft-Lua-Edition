@@ -5,7 +5,7 @@ The purpose of developing this game is to allow newer Android versions to play M
 This game was developed using Lua and Lua JIT on LÖVE and G3D. It is 100% open source and non-profit.
 -
 This game was created by K.DEV, or Kamada_Dev, and uses the following AI for generation: ChatGPT, Claude, Gemini.
-
+-
 Thank you for reading to the end ♡
 
 Project Name: LÖVECraft
